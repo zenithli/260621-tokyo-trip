@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>发现东京 · 科学与艺术的家族五日游（6/21–6/25）</title>
+<meta name="description" content="2大1小・从大阪出发・五天东京游学：teamLab Planets、日本科学未来館、多摩六都科学館、国立新美術館、代官山蔦屋書店、新宿・银座">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink:#263238; --ink-soft:#4d5d66; --muted:#7b8d94;
+    --cream:#fff8ed; --cream-deep:#f5e8c8; --paper:#fffdf8;
+    --gold:#d9a441; --gold-deep:#8a6420; --gold-light:#e8c87f;
+    --green:#5b8c5a; --green-deep:#3d6147; --green-soft:#a8c98a;
+    --azalea:#d85c72; --azalea-soft:#f5c2cb;
+    --brown:#7a593f; --brown-light:#c4a584;
+    --sky:#cdefff; --sun:#ffd76b;
+    --navy:#1a2a3a; --steel:#3a5068;
+    --line:rgba(38,50,56,0.10); --line-warm:rgba(217,164,65,0.28);
+    --shadow-lg:0 24px 60px rgba(38,50,56,0.18);
+    --shadow-md:0 14px 36px rgba(38,50,56,0.12);
+    --shadow-sm:0 6px 18px rgba(38,50,56,0.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+    color:var(--ink); line-height:1.78; font-size:15.5px;
+    background:var(--cream); overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+    background-image:
+      radial-gradient(circle at 12% 10%, rgba(217,164,65,0.05) 0%, transparent 45%),
+      radial-gradient(circle at 88% 92%, rgba(58,80,104,0.04) 0%, transparent 45%);
+  }
+
+  /* ===== Entry overlay ===== */
+  .enter-overlay{
+    position:fixed; inset:0; z-index:2000;
+    display:flex; align-items:center; justify-content:center;
+    padding:28px; cursor:pointer;
+    background:
+      radial-gradient(ellipse at 20% 25%, rgba(217,164,65,0.14) 0%, transparent 45%),
+      radial-gradient(ellipse at 80% 80%, rgba(58,80,104,0.2) 0%, transparent 45%),
+      linear-gradient(135deg, #0d1b2a 0%, #1a2a3a 50%, #0f1e2e 100%);
+    transition:opacity .65s ease, visibility .65s ease;
+  }
+  .enter-overlay.hidden{opacity:0; visibility:hidden; pointer-events:none}
+  .enter-card{
+    text-align:center; max-width:620px; color:#fff5dc;
+    animation:enter-rise .9s cubic-bezier(.2,.7,.2,1) both;
+  }
+  @keyframes enter-rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+  .enter-eyebrow{
+    font-family:"Cormorant Garamond",serif; font-style:italic;
+    font-size:14px; letter-spacing:0.35em; text-transform:uppercase;
+    color:var(--gold-light); margin-bottom:22px;
+  }
+  .enter-name{
+    font-family:"Noto Serif SC",serif; font-weight:500;
+    font-size:clamp(32px,5vw,50px); line-height:1.25;
+    letter-spacing:0.04em; margin-bottom:14px; color:#fff5dc;
+  }
+  .enter-name .accent{color:var(--gold-light);
+    font-family:"Cormorant Garamond",serif; font-style:italic; font-weight:500}
+  .enter-sub{
+    font-family:"Noto Serif SC",serif; font-weight:400;
+    font-size:15px; line-height:1.9; max-width:480px; margin:8px auto 24px;
+    color:rgba(255,245,220,0.78);
+  }
+  .enter-date{
+    font-family:"JetBrains Mono",monospace; font-size:13px;
+    letter-spacing:0.08em; color:rgba(255,245,220,0.62);
+    border-top:1px solid rgba(255,245,220,0.18);
+    border-bottom:1px solid rgba(255,245,220,0.18);
+    padding:10px 22px; display:inline-block; margin-bottom:30px;
+  }
+  .enter-btn{
+    font-family:inherit; font-size:15px; font-weight:700;
+    letter-spacing:0.04em; color:#0d1b2a;
+    background:linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 100%);
+    border:none; border-radius:40px; padding:14px 40px; cursor:pointer;
+    display:inline-flex; align-items:center; gap:10px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.42);
+    transition:transform .18s, box-shadow .18s;
+    animation:enter-btn-pulse 2.8s ease-in-out infinite;
+  }
+  .enter-btn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 14px 36px rgba(0,0,0,0.5)}
+  .enter-btn-ico{font-size:11px}
+  @keyframes enter-btn-pulse{
+    0%,100%{box-shadow:0 10px 30px rgba(0,0,0,0.42)}
+    50%{box-shadow:0 10px 30px rgba(0,0,0,0.42), 0 0 0 12px rgba(232,200,127,0.13)}
+  }
+  .enter-hint{margin-top:18px; font-size:12px; letter-spacing:0.05em; color:rgba(255,245,220,0.42)}
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative; min-height:100vh; overflow:hidden;
+    display:grid; place-items:center; padding:80px 18px 130px;
+    background:linear-gradient(180deg, #cde3f8 0%, #fef0d5 56%, #f5e0b6 100%);
+  }
+  .sun{
+    position:absolute; right:13%; top:13%; width:120px; height:120px; border-radius:50%;
+    background:radial-gradient(circle, #fffce0 0%, #ffd76b 55%, rgba(255,215,107,0) 72%);
+    animation:sun-pulse 4.5s ease-in-out infinite;
+  }
+  @keyframes sun-pulse{50%{transform:scale(1.06);opacity:.92}}
+  .cloud{
+    position:absolute; background:#fff; border-radius:999px; opacity:0.85;
+    filter:drop-shadow(0 6px 14px rgba(84,108,128,.14));
+    animation:cloud-drift 38s linear infinite;
+  }
+  .cloud:before,.cloud:after{content:"";position:absolute;background:#fff;border-radius:50%}
+  .cloud.c1{width:160px;height:50px;top:11%;left:-180px}
+  .cloud.c1:before{width:78px;height:78px;left:30px;top:-32px}
+  .cloud.c1:after{width:96px;height:96px;right:18px;top:-44px}
+  .cloud.c2{width:230px;height:64px;top:24%;left:-280px;animation-duration:52s;animation-delay:5s;opacity:0.72}
+  .cloud.c2:before{width:90px;height:90px;left:42px;top:-44px}
+  .cloud.c2:after{width:110px;height:110px;right:30px;top:-54px}
+  .cloud.c3{width:140px;height:44px;top:36%;left:-160px;animation-duration:46s;animation-delay:18s;opacity:0.6}
+  .cloud.c3:before{width:66px;height:66px;left:24px;top:-28px}
+  .cloud.c3:after{width:80px;height:80px;right:14px;top:-36px}
+  @keyframes cloud-drift{to{transform:translateX(calc(100vw + 380px))}}
+
+  /* Tokyo skyline silhouette */
+  .mountains-far{
+    position:absolute; left:0; right:0; bottom:32%;
+    height:28%; pointer-events:none; opacity:0.45;
+    background:linear-gradient(180deg, rgba(58,80,104,0.5), rgba(58,80,104,0.75));
+    clip-path:polygon(0 80%, 4% 65%, 8% 75%, 12% 40%, 13% 30%, 14% 40%, 16% 75%, 20% 72%, 24% 50%, 26% 30%, 27% 20%, 28% 30%, 30% 50%, 34% 72%, 40% 62%, 45% 35%, 46% 25%, 47% 35%, 50% 62%, 55% 68%, 62% 45%, 65% 55%, 70% 38%, 72% 28%, 74% 38%, 78% 55%, 84% 60%, 88% 42%, 91% 52%, 94% 65%, 97% 55%, 100% 70%, 100% 100%, 0 100%);
+  }
+  .mountains{
+    position:absolute; left:0; right:0; bottom:0;
+    height:38%; pointer-events:none;
+    background:linear-gradient(180deg, #4d6b7e 0%, #3a5068 60%, #2a3d52 100%);
+    clip-path:polygon(0 65%, 6% 50%, 10% 60%, 15% 32%, 17% 22%, 19% 32%, 22% 58%, 28% 52%, 35% 30%, 38% 18%, 40% 10%, 42% 18%, 46% 32%, 52% 28%, 58% 42%, 63% 25%, 66% 15%, 69% 25%, 73% 40%, 80% 35%, 85% 20%, 88% 30%, 92% 48%, 96% 38%, 100% 52%, 100% 100%, 0 100%);
+  }
+  .city-lights{
+    position:absolute; left:0; right:0; bottom:8%; height:30%;
+    pointer-events:none;
+    background-image:
+      radial-gradient(circle at 15% 60%, rgba(255,220,120,0.9) 0 2px, transparent 2px),
+      radial-gradient(circle at 22% 75%, rgba(255,220,120,0.7) 0 2px, transparent 2px),
+      radial-gradient(circle at 28% 55%, rgba(180,210,255,0.9) 0 2px, transparent 2px),
+      radial-gradient(circle at 35% 70%, rgba(255,220,120,0.8) 0 2px, transparent 2px),
+      radial-gradient(circle at 42% 58%, rgba(255,220,120,0.7) 0 2px, transparent 2px),
+      radial-gradient(circle at 48% 65%, rgba(180,210,255,0.9) 0 2px, transparent 2px),
+      radial-gradient(circle at 55% 50%, rgba(255,220,120,0.9) 0 3px, transparent 3px),
+      radial-gradient(circle at 62% 68%, rgba(255,220,120,0.8) 0 2px, transparent 2px),
+      radial-gradient(circle at 70% 55%, rgba(180,210,255,0.9) 0 2px, transparent 2px),
+      radial-gradient(circle at 78% 62%, rgba(255,220,120,0.7) 0 2px, transparent 2px),
+      radial-gradient(circle at 84% 70%, rgba(255,220,120,0.9) 0 2px, transparent 2px),
+      radial-gradient(circle at 90% 55%, rgba(180,210,255,0.8) 0 2px, transparent 2px);
+    opacity:0.7;
+  }
+  .road{
+    position:absolute; bottom:0; left:-5%; right:-5%; height:14%;
+    background:linear-gradient(180deg, #4d5157, #34383d);
+    clip-path:polygon(0 55%, 100% 20%, 100% 100%, 0 100%);
+  }
+  .road:after{
+    content:""; position:absolute; left:0; right:0; top:42%; height:3px;
+    background:repeating-linear-gradient(90deg, #f9e9a8 0 46px, transparent 46px 92px);
+    opacity:0.85; transform:rotate(-3deg);
+  }
+  .car{
+    position:absolute; bottom:6%; left:-180px; width:148px; height:66px;
+    animation:car-drive 16s ease-in-out infinite;
+    filter:drop-shadow(0 9px 14px rgba(0,0,0,0.28));
+  }
+  .car .body{position:absolute;bottom:15px;width:148px;height:43px;border-radius:24px 32px 16px 16px;background:linear-gradient(180deg,#79b4e8,#4a90d9)}
+  .car .top{position:absolute;bottom:43px;left:38px;width:70px;height:34px;border-radius:30px 30px 0 0;background:#deeffe;border:4px solid #4a90d9}
+  .car .w{position:absolute;bottom:5px;width:24px;height:24px;border-radius:50%;background:#263238;border:5px solid #90a4ae}
+  .car .w1{left:22px}.car .w2{right:18px}
+  @keyframes car-drive{
+    0%{transform:translateX(0)} 50%{transform:translateX(calc(100vw + 240px)) translateY(-24px)}
+    100%{transform:translateX(calc(100vw + 240px)) translateY(-24px)}
+  }
+  .bird{position:absolute;font-size:18px;color:rgba(38,50,56,0.45);font-weight:700;animation:bird-fly 26s linear infinite}
+  .bird.b1{top:18%;left:-40px;animation-delay:3s}
+  .bird.b2{top:25%;left:-40px;animation-delay:13s;font-size:14px;opacity:0.7}
+  @keyframes bird-fly{
+    0%{transform:translateX(0) translateY(0)}
+    50%{transform:translateX(50vw) translateY(-22px)}
+    100%{transform:translateX(105vw) translateY(0)}
+  }
+
+  .hero-card{
+    position:relative; z-index:5; max-width:760px; text-align:center;
+    background:rgba(255,253,248,0.88); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.7);
+    border-radius:32px; padding:44px 36px; box-shadow:var(--shadow-lg);
+  }
+  .hero-eyebrow{
+    font-family:"Cormorant Garamond",serif; font-style:italic; font-weight:500;
+    font-size:13px; letter-spacing:0.4em; text-transform:uppercase;
+    color:var(--gold-deep); margin-bottom:14px;
+  }
+  .hero-card h1{
+    font-family:"Noto Serif SC",serif; font-weight:500;
+    font-size:clamp(34px,5vw,56px); line-height:1.2;
+    letter-spacing:0.03em; margin-bottom:16px; color:var(--ink);
+  }
+  .hero-card h1 .accent{color:var(--gold-deep);
+    font-family:"Cormorant Garamond","Noto Serif SC",serif; font-style:italic; font-weight:500}
+  .hero-card .deck{
+    font-family:"Noto Serif SC",serif; font-weight:400;
+    font-size:16px; color:var(--ink-soft); line-height:1.9;
+    max-width:560px; margin:0 auto 22px;
+  }
+  .hero-card .route-text{
+    font-size:13.5px; color:var(--muted); letter-spacing:0.02em;
+    line-height:1.95; margin-bottom:24px;
+  }
+  .hero-card .route-text strong{color:var(--gold-deep);font-weight:600}
+  .hero-dates{
+    display:inline-flex; gap:8px; align-items:baseline;
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+    padding:10px 22px; font-family:"JetBrains Mono",monospace; font-size:13px;
+    color:var(--gold-deep); letter-spacing:0.06em; font-weight:600;
+  }
+
+  /* ===== Inline music player ===== */
+  .music-player{
+    display:flex; align-items:center; gap:11px;
+    max-width:420px; margin:24px auto 0;
+    padding:9px 16px;
+    background:rgba(245,232,200,0.65);
+    border:1px solid rgba(217,164,65,0.32);
+    border-radius:40px;
+  }
+  .mp-btn{
+    flex-shrink:0; width:32px; height:32px; padding:0;
+    border:none; border-radius:50%;
+    background:linear-gradient(135deg, var(--gold-deep) 0%, var(--gold) 100%);
+    color:#fff; cursor:pointer;
+    display:flex; align-items:center; justify-content:center;
+    font-size:11px; line-height:1;
+    box-shadow:0 2px 8px rgba(138,100,32,0.3);
+    transition:transform .15s;
+  }
+  .mp-btn:hover{transform:scale(1.1)}
+  .mp-icon-play{margin-left:2px}
+  .mp-icon-pause{display:none;letter-spacing:-1px}
+  .music-player.playing .mp-icon-play{display:none}
+  .music-player.playing .mp-icon-pause{display:inline}
+  .mp-track{position:relative; flex:1; height:5px; background:rgba(38,50,56,0.14); border-radius:3px; cursor:pointer}
+  .mp-fill{position:absolute; left:0; top:0; height:100%; width:0%; background:linear-gradient(90deg, var(--gold) 0%, var(--gold-light) 100%); border-radius:3px}
+  .mp-thumb{position:absolute; top:50%; left:0%; width:13px; height:13px; transform:translate(-50%,-50%); background:#fff; border:2px solid var(--gold); border-radius:50%; box-shadow:0 1px 3px rgba(0,0,0,0.22); pointer-events:none}
+  .mp-time{flex-shrink:0; font-family:"JetBrains Mono",monospace; font-size:11px; font-weight:500; color:var(--gold-deep); min-width:78px; text-align:right}
+
+  /* ===== Floating music button ===== */
+  .music-toggle{
+    position:fixed; bottom:24px; right:24px;
+    width:48px; height:48px; padding:0;
+    background:linear-gradient(135deg, var(--navy) 0%, var(--steel) 100%);
+    color:var(--gold-light);
+    border:1px solid rgba(217,164,65,0.5);
+    border-radius:50%; cursor:pointer;
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 6px 20px rgba(38,50,56,0.32);
+    transition:opacity .2s, transform .2s;
+    z-index:999; opacity:0.88;
+  }
+  .music-toggle:hover{opacity:1;transform:translateY(-3px)}
+  .music-toggle.paused{opacity:0.5}
+  .music-toggle.paused:hover{opacity:0.88}
+  .music-icon{font-size:20px;line-height:1}
+  .music-toggle.playing .music-icon{animation:music-pulse 1.6s ease-in-out infinite}
+  @keyframes music-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
+
+  /* ===== Main content ===== */
+  main{max-width:1200px; margin:-90px auto 60px; padding:0 18px; position:relative; z-index:6}
+
+  .section-eyebrow{
+    font-family:"Cormorant Garamond",serif; font-style:italic; font-weight:500;
+    font-size:13px; letter-spacing:0.3em; text-transform:uppercase;
+    color:var(--gold-deep); margin-bottom:8px; text-align:center;
+  }
+  .section-title{
+    font-family:"Noto Serif SC",serif; font-weight:500;
+    font-size:clamp(28px,4vw,44px); line-height:1.25;
+    letter-spacing:0.03em; margin-bottom:8px; text-align:center; color:var(--ink);
+  }
+  .section-title .accent{color:var(--gold-deep);
+    font-family:"Cormorant Garamond","Noto Serif SC",serif; font-style:italic}
+  .section-sub{
+    text-align:center; color:var(--ink-soft); font-size:14.5px; line-height:1.9;
+    max-width:680px; margin:0 auto 32px;
+  }
+
+  /* ===== Spots gallery ===== */
+  .spots-section{margin:0 auto 60px; max-width:1200px}
+
+  .spot-card{
+    background:var(--paper); border:1px solid var(--line);
+    border-radius:28px; overflow:hidden;
+    box-shadow:var(--shadow-md); margin-bottom:32px;
+    display:grid; grid-template-columns:1fr 1fr;
+  }
+  .spot-card.featured{grid-template-columns:1.3fr 1fr}
+  .spot-card.reverse{grid-template-columns:1fr 1.3fr}
+  .spot-card.reverse .spot-photo{order:2}
+  .spot-card.reverse .spot-body{order:1}
+
+  .spot-photo{
+    position:relative; min-height:340px; overflow:hidden;
+    background:linear-gradient(135deg, var(--cream-deep), var(--cream));
+  }
+  .spot-photo img{
+    width:100%; height:100%; object-fit:cover; display:block;
+    transition:transform .8s ease;
+  }
+  .spot-card:hover .spot-photo img{transform:scale(1.04)}
+  .spot-photo .photo-tag{
+    position:absolute; top:18px; left:18px;
+    background:rgba(255,253,248,0.95); color:var(--gold-deep);
+    font-size:11px; font-weight:700; letter-spacing:0.18em;
+    padding:6px 14px; border-radius:30px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.15);
+  }
+  .spot-thumbs{
+    position:absolute; bottom:14px; left:14px; right:14px;
+    display:flex; gap:8px;
+  }
+  .spot-thumbs img{
+    width:64px; height:48px; object-fit:cover;
+    border-radius:6px; border:2px solid rgba(255,255,255,0.85);
+    box-shadow:0 2px 8px rgba(0,0,0,0.25); cursor:pointer;
+    transition:transform .2s;
+  }
+  .spot-thumbs img:hover{transform:scale(1.08)}
+
+  .spot-body{
+    padding:32px 36px;
+    display:flex; flex-direction:column; justify-content:center;
+  }
+  .spot-no{
+    font-family:"Cormorant Garamond",serif; font-style:italic;
+    font-size:14px; letter-spacing:0.3em; text-transform:uppercase;
+    color:var(--gold-deep); margin-bottom:10px;
+  }
+  .spot-name{
+    font-family:"Noto Serif SC",serif; font-weight:500;
+    font-size:clamp(22px,2.8vw,30px); line-height:1.3;
+    margin-bottom:8px; color:var(--ink); letter-spacing:0.02em;
+  }
+  .spot-name .accent-line{
+    display:block; width:36px; height:2px; background:var(--gold);
+    margin:14px 0 16px;
+  }
+  .spot-desc{
+    color:var(--ink-soft); font-size:14.5px; line-height:1.9;
+    margin-bottom:18px;
+  }
+  .spot-desc strong{color:var(--gold-deep); font-weight:600}
+  .spot-meta{
+    display:grid; gap:6px; padding-top:14px;
+    border-top:1px dashed var(--line);
+    font-family:"JetBrains Mono",monospace; font-size:12px;
+    color:var(--muted); line-height:1.7;
+  }
+  .spot-meta div span{color:var(--gold-deep); font-weight:600; margin-right:6px}
+
+  /* ===== Day timeline ===== */
+  .day-panel{
+    background:var(--paper); border:1px solid var(--line);
+    border-radius:28px; padding:32px 30px; margin:24px 0;
+    box-shadow:var(--shadow-md);
+  }
+  .day-header-row{
+    display:flex; align-items:baseline; gap:18px; flex-wrap:wrap;
+    border-bottom:2px solid var(--line); padding-bottom:12px; margin-bottom:20px;
+  }
+  .day-badge{
+    font-family:"Cormorant Garamond",serif; font-style:italic;
+    background:linear-gradient(135deg, var(--gold-deep), var(--gold));
+    color:#fff; padding:6px 18px; border-radius:30px;
+    font-size:14px; font-weight:600; letter-spacing:0.08em;
+    box-shadow:0 3px 10px rgba(138,100,32,0.25);
+  }
+  .day-h{
+    font-family:"Noto Serif SC",serif; font-size:24px; font-weight:500;
+    color:var(--ink);
+  }
+  .day-h small{display:block; font-size:12px; color:var(--muted);
+    font-family:"JetBrains Mono",monospace; letter-spacing:0.04em; margin-top:3px;
+    font-weight:400;}
+
+  .timeline{display:grid; gap:14px}
+  .slot{display:grid; grid-template-columns:130px 1fr; gap:18px; align-items:stretch}
+  .slot .time{
+    background:linear-gradient(135deg, var(--navy) 0%, var(--steel) 100%);
+    color:#fff; border-radius:18px;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    text-align:center; padding:12px 10px;
+    box-shadow:0 4px 12px rgba(26,42,58,0.22);
+  }
+  .slot .time strong{font-family:"JetBrains Mono",monospace; font-size:15px; font-weight:600; letter-spacing:0.03em; line-height:1.3}
+  .slot .time em{font-style:normal; font-size:11px; opacity:0.82; margin-top:2px; letter-spacing:0.04em}
+  .slot .event{
+    background:#fff; border:1px solid var(--line);
+    border-radius:18px; padding:16px 20px;
+    box-shadow:var(--shadow-sm);
+  }
+  .slot .event h3{
+    font-family:"Noto Serif SC",serif; font-size:17px; font-weight:600;
+    color:var(--ink); margin-bottom:6px;
+  }
+  .slot .event p{color:var(--ink-soft); font-size:14px; line-height:1.85}
+  .slot .event small{
+    display:block; margin-top:8px; color:var(--muted);
+    font-family:"JetBrains Mono",monospace; font-size:11.5px; letter-spacing:0.03em;
+  }
+  .slot.highlight .event{
+    background:linear-gradient(135deg, #fff9ef 0%, #fff 100%);
+    border-color:var(--line-warm);
+  }
+  .slot.highlight .event h3{color:var(--gold-deep)}
+
+  /* ===== Info cards ===== */
+  .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:6px}
+  .info-card{
+    background:linear-gradient(135deg, var(--cream) 0%, var(--paper) 100%);
+    border:1px solid var(--line);
+    border-radius:18px; padding:18px 20px;
+  }
+  .info-card .label{
+    font-family:"Cormorant Garamond",serif; font-style:italic;
+    font-size:12px; letter-spacing:0.18em; text-transform:uppercase;
+    color:var(--gold-deep); margin-bottom:8px;
+  }
+  .info-card h4{
+    font-family:"Noto Serif SC",serif; font-size:16px; font-weight:600;
+    margin-bottom:10px; color:var(--ink);
+  }
+  .info-card .rows{display:grid; gap:5px; font-size:13px; color:var(--ink-soft)}
+  .info-card .rows .row{display:flex; gap:8px}
+  .info-card .rows .row span{color:var(--muted); min-width:60px; flex-shrink:0}
+  .info-card .rows strong{color:var(--ink);font-weight:600}
+
+  /* ===== Cautions ===== */
+  .cautions-panel{
+    background:linear-gradient(135deg, #fff5e8 0%, #fef0d5 100%);
+    border:1px solid var(--line-warm);
+    border-left:5px solid var(--gold);
+  }
+  .caution-list{display:grid; gap:11px; margin-top:6px}
+  .caution-list .item{
+    display:grid; grid-template-columns:32px 1fr; gap:10px; align-items:start;
+    padding:11px 0; border-bottom:1px dashed rgba(217,164,65,0.3);
+  }
+  .caution-list .item:last-child{border-bottom:none}
+  .caution-list .ico{
+    width:26px; height:26px; border-radius:50%;
+    background:rgba(217,164,65,0.18); color:var(--gold-deep);
+    display:flex; align-items:center; justify-content:center;
+    font-size:13px; font-weight:700;
+  }
+  .caution-list .text{font-size:13.5px; line-height:1.78; color:var(--ink-soft)}
+  .caution-list .text strong{color:var(--gold-deep); font-weight:600}
+
+  /* ===== Family band ===== */
+  .family-band{
+    background:linear-gradient(180deg, #fef8eb 0%, #f5e8c8 100%);
+    padding:38px 28px; border-radius:28px;
+    position:relative; overflow:hidden;
+    border:1px solid var(--line); margin:24px 0;
+  }
+  .family-band .caption{text-align:center; margin-bottom:18px}
+  .family-band .caption-eyebrow{
+    font-family:"Cormorant Garamond",serif; font-style:italic;
+    font-size:13px; letter-spacing:0.3em; text-transform:uppercase;
+    color:var(--gold-deep); margin-bottom:8px;
+  }
+  .family-band .caption-text{
+    font-family:"Noto Serif SC",serif; font-size:18px; font-weight:500;
+    color:var(--ink); line-height:1.7;
+  }
+  .silhouettes{position:relative; height:140px; max-width:460px; margin:18px auto 0}
+  .silhouettes .hill{
+    position:absolute; left:-5%; right:-5%; bottom:0;
+    height:50px;
+    background:linear-gradient(180deg, rgba(77,107,126,0.5), rgba(58,80,104,0.7));
+    border-radius:50% 50% 0 0;
+  }
+  .person{position:absolute; bottom:30px; width:38px; height:80px; animation:bob 2.8s ease-in-out infinite}
+  .person:before{content:""; position:absolute; top:0; left:9px; width:20px; height:20px; border-radius:50%; background:#f0c29a}
+  .person:after{content:""; position:absolute; top:22px; left:5px; width:28px; height:42px; border-radius:14px 14px 8px 8px; background:var(--c)}
+  .person i{position:absolute; bottom:0; left:11px; width:6px; height:24px; background:#465a64; border-radius:6px; box-shadow:11px 0 0 #465a64; font-style:normal}
+  .p-dad{left:28%; --c:#5b7c6d; animation-delay:0.2s}
+  .p-mom{left:46%; --c:#c47878; animation-delay:0.5s}
+  .p-kid{left:63%; --c:#f0c25a; height:55px; bottom:38px; animation-delay:0.9s}
+  @keyframes bob{50%{transform:translateY(-7px)}}
+
+  /* ===== Footer ===== */
+  footer{
+    text-align:center; padding:40px 24px 60px;
+    color:var(--muted); font-size:13px;
+    border-top:1px solid var(--line); margin-top:36px;
+  }
+  footer .footer-quote{
+    font-family:"Noto Serif SC",serif; font-size:18px; color:var(--ink);
+    margin-bottom:10px; line-height:1.7;
+  }
+  footer .footer-credit{
+    font-family:"JetBrains Mono",monospace; font-size:10.5px;
+    letter-spacing:0.04em; color:var(--muted); margin-top:12px;
+  }
+  footer a{color:var(--gold-deep); text-decoration:none}
+
+  /* ===== Responsive ===== */
+  @media(max-width:840px){
+    .spot-card,.spot-card.featured,.spot-card.reverse{grid-template-columns:1fr}
+    .spot-card.reverse .spot-photo{order:1}
+    .spot-card.reverse .spot-body{order:2}
+    .spot-photo{min-height:260px}
+    .spot-body{padding:24px 26px}
+  }
+  @media(max-width:680px){
+    .hero{padding:60px 14px 100px}
+    .slot{grid-template-columns:1fr; gap:8px}
+    .slot .time{padding:8px; flex-direction:row; gap:8px; justify-content:flex-start}
+    .slot .time strong{font-size:14px}
+    .day-panel{padding:24px 20px}
+  }
+  @media print{
+    .enter-overlay,.music-player,.music-toggle,.cloud,.bird,.car{display:none!important}
+    body{background:white}
+    .hero{min-height:auto;background:white;padding:30px 0}
+    .day-panel{box-shadow:none;break-inside:avoid}
+    .spot-card{box-shadow:none;break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ ENTRY OVERLAY ============ -->
+<div class="enter-overlay" id="enter-overlay" role="button" tabindex="0" aria-label="进入旅程">
+  <div class="enter-card">
+    <div class="enter-eyebrow">TOKYO · A FAMILY JOURNEY · 2026</div>
+    <div class="enter-name">发现东京<br><span class="accent">科学と芸術の旅</span></div>
+    <div class="enter-sub">三口之家从大阪出发，五天探索东京——teamLab 的光影、未来馆的宇宙球幕、多摩六都的巨型星象仪、乃木坂的现代美术，还有代官山书店的一整个下午。</div>
+    <div class="enter-date">2026 . 6 . 21 日 ——— 6 . 25 木</div>
+    <button class="enter-btn" id="enter-btn" type="button"><span class="enter-btn-ico">▶</span> 进入旅程</button>
+    <div class="enter-hint">♪ 进入后背景音乐自动播放</div>
+  </div>
+</div>
+<noscript><style>#enter-overlay{display:none!important;}</style></noscript>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="sun"></div>
+  <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
+  <div class="bird b1">⌒</div><div class="bird b2">⌒</div>
+  <div class="mountains-far"></div>
+  <div class="mountains"></div>
+  <div class="city-lights"></div>
+  <div class="road"></div>
+  <div class="car"><div class="top"></div><div class="body"></div><div class="w w1"></div><div class="w w2"></div></div>
+  <div class="hero-card">
+    <div class="hero-eyebrow">FAMILY TRIP · 東京 五日游学</div>
+    <h1>发现东京<span class="accent">、科学と芸術</span></h1>
+    <p class="deck">爸爸妈妈带着小学三年级的女儿，从大阪坐新干线出发。住赤坂，玩六本木、代官山、豊洲、西東京，让孩子在玩中学，让大人也重新对世界好奇一次。</p>
+    <div class="route-text">
+      <strong>大阪（新大阪）</strong> → 東京（のぞみ約2.5h）→ 銀座 初夜<br>
+      → 国立新美術館 → <strong>米国大使館</strong>（ビザ 6/22 14:00）→ 代官山蔦屋<br>
+      → 多摩六都科学館（プラネタリウム） → <strong>teamLab Planets</strong> → 日本科学未来館<br>
+      → 東京（東京駅）→ <strong>新大阪</strong>
+    </div>
+    <div class="hero-dates">2026.06.21 日 — 06.25 木 · 4泊5日</div>
+    <div class="music-player" id="music-player">
+      <button class="mp-btn" id="mp-btn" type="button" aria-label="背景音乐 播放/暂停"><span class="mp-icon-play">▶</span><span class="mp-icon-pause">❚❚</span></button>
+      <div class="mp-track" id="mp-track" role="slider" aria-label="音乐进度" tabindex="0"><div class="mp-fill" id="mp-fill"></div><div class="mp-thumb" id="mp-thumb"></div></div>
+      <span class="mp-time" id="mp-time">0:00 / 0:00</span>
+    </div>
+  </div>
+</section>
+
+<main>
+
+<!-- ============ SPOTS GALLERY ============ -->
+<section class="spots-section">
+  <div class="section-eyebrow">SIX PLACES · 六段体验</div>
+  <h2 class="section-title">先看这些 <span class="accent">— scenes worth going for</span></h2>
+  <p class="section-sub">从乃木坂的流动玻璃幕墙，到豊洲的光影水中世界；从西東京的巨型星象仪，到代官山树影里的书店——六个地方，每一个都会让小孩子睁大眼睛，也让大人重新变成孩子。</p>
+
+  <!-- Spot 1: 国立新美術館 -->
+  <article class="spot-card featured">
+    <div class="spot-photo">
+      <img src="images/nact-main.jpg" alt="国立新美術館 波浪玻璃外观" loading="lazy">
+      <div class="photo-tag">DAY 2 · 上午</div>
+      <div class="spot-thumbs">
+        <img src="images/nact-main.jpg" alt="玻璃幕墙外观" onclick="this.closest('.spot-card').querySelector('.spot-photo > img').src=this.src">
+        <img src="images/nact-inside.jpg" alt="美术馆内部" onclick="this.closest('.spot-card').querySelector('.spot-photo > img').src=this.src">
+        <img src="images/nact-front.jpg" alt="正面入口" onclick="this.closest('.spot-card').querySelector('.spot-photo > img').src=this.src">
+      </div>
+    </div>
+    <div class="spot-body">
+      <div class="spot-no">01 · NATIONAL ART CENTER</div>
+      <h3 class="spot-name">国立新美術館<span class="accent-line"></span></h3>
+      <p class="spot-desc">由黑川纪章设计的 <strong>流动玻璃幕墙</strong> 本身就是一件艺术品——14,000㎡ 的展览面积，每次开馆都是全新的展览矩阵。没有常设展，意味着每次来都不一样。6 月这个季节通常有几场同期展览，加上免费开放的公共空间，光在大厅里仰望那块玻璃也值回票价。孩子不一定懂美术，但 <strong>那面玻璃一定会让她站在那里说「哇」</strong>。</p>
+      <div class="spot-meta">
+        <div><span>地址</span>〒106-8558 東京都港区六本木7-22-2</div>
+        <div><span>交通</span>東京メトロ千代田線 <strong>乃木坂駅</strong> 直結 / 大江戸線 六本木駅 徒歩4分</div>
+        <div><span>开馆</span>10:00—18:00 ※金曜は20:00まで（入場は閉館30分前まで）</div>
+        <div><span>休馆</span><strong>毎週火曜日定休</strong>（祝日の場合は翌平日休）→ Day 2 月曜 ✓</div>
+        <div><span>门票</span>公共空間 <strong>免費</strong>・展览会按展各异（官网确认当期）</div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Spot 2: 代官山蔦屋書店 (CSS art card) -->
+  <article class="spot-card reverse">
+    <div class="spot-photo" style="background:linear-gradient(160deg, #1a2a1a 0%, #2d3a2a 40%, #1e2e1e 100%); min-height:340px;">
+      <div class="photo-tag" style="background:rgba(255,253,248,0.95); color:#2d4a2d">DAY 2 · 下午</div>
+      <div style="position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:36px; text-align:center;">
+        <!-- Tree silhouettes -->
+        <div style="display:flex; gap:20px; align-items:flex-end; margin-bottom:24px; opacity:0.7">
+          <div style="width:3px; height:90px; background:#4a6a4a; border-radius:2px; position:relative">
+            <div style="position:absolute; top:-10px; left:-14px; width:30px; height:30px; background:radial-gradient(circle, #3d5c3d, #2a4a2a); border-radius:50%"></div>
+          </div>
+          <div style="width:4px; height:110px; background:#3d5c3d; border-radius:2px; position:relative">
+            <div style="position:absolute; top:-14px; left:-18px; width:38px; height:38px; background:radial-gradient(circle, #4d7040, #2a4a28); border-radius:50%"></div>
+          </div>
+          <div style="width:3px; height:80px; background:#4a6a4a; border-radius:2px; position:relative">
+            <div style="position:absolute; top:-10px; left:-14px; width:28px; height:28px; background:radial-gradient(circle, #3d5c3d, #2d4a2d); border-radius:50%"></div>
+          </div>
+        </div>
+        <div style="font-family:'Cormorant Garamond',serif; font-size:48px; font-weight:400; color:#f5e8c8; letter-spacing:0.12em; line-height:1; text-shadow:0 3px 16px rgba(0,0,0,0.6)">T-SITE</div>
+        <div style="font-size:12px; letter-spacing:0.3em; color:rgba(245,232,200,0.72); margin-top:8px; font-family:'JetBrains Mono',monospace">— 代官山 DAIKANYAMA —</div>
+        <div style="margin-top:22px; padding:8px 20px; border:1px solid rgba(245,232,200,0.3); border-radius:24px; font-size:11px; letter-spacing:0.16em; color:rgba(245,232,200,0.62); font-family:'JetBrains Mono',monospace">9:00 — 22:00</div>
+      </div>
+    </div>
+    <div class="spot-body">
+      <div class="spot-no">02 · DAIKANYAMA T-SITE</div>
+      <h3 class="spot-name">代官山蔦屋書店<span class="accent-line"></span></h3>
+      <p class="spot-desc">树荫下的书店，不只卖书。由 <strong>Klein Dytham Architecture</strong> 设计，三栋低矮建筑隐入代官山的树林里——文艺、旅行、料理、音乐、电影，每个区域都是一个值得迷路的世界。女孩会发现这里有一整排关于 <strong>科学与星球的绘本</strong>，还有 Starbucks 的露天座位。Embassy 签证面完之后，这里是最好的解压地。</p>
+      <div class="spot-meta">
+        <div><span>地址</span>〒150-0033 東京都渋谷区猿楽町17-5</div>
+        <div><span>交通</span>東急東横線 <strong>代官山駅</strong> 正面口 徒歩5分</div>
+        <div><span>营业</span>書店 9:00—22:00 <strong>年中無休</strong>（元日除く）</div>
+        <div><span>电话</span>03-3770-2525</div>
+        <div><span>建议</span>傍晚 Starbucks 露台、绘本区给孩子各选一本留念</div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Spot 3: 多摩六都科学館 -->
+  <article class="spot-card featured">
+    <div class="spot-photo">
+      <img src="images/tama6-main.jpg" alt="多摩六都科学館 建物外観" loading="lazy">
+      <div class="photo-tag">DAY 3 · 全天</div>
+    </div>
+    <div class="spot-body">
+      <div class="spot-no">03 · TAMA ROKUTO SCIENCE</div>
+      <h3 class="spot-name">多摩六都科学館<span class="accent-line"></span></h3>
+      <p class="spot-desc">小学三年级的孩子，这是本次行程里 <strong>最属于她的地方</strong>。世界最大级的投影式星象仪（口径 27.5m）、活体动植物观察室、科学实验 Show、互动展示区——从「为什么天上有星星」到「光速到底有多快」，玩四个小时不够。<strong>プラネタリウムは必見</strong>，建议早预约（开馆后现场排票）。</p>
+      <div class="spot-meta">
+        <div><span>地址</span>〒188-0014 東京都西東京市芝久保町5-10-64</div>
+        <div><span>交通</span>西武新宿線 <strong>花小金井駅</strong> → はなバス第4北ルート 約6分 / 徒歩18分</div>
+        <div><span>从赤坂</span>赤坂見附(丸の内線) → 新宿(西武新宿線) → 花小金井 計約60分</div>
+        <div><span>开馆</span>9:30—17:00（発券16:00まで）<strong>月曜定休</strong> → Day 3 火曜 ✓</div>
+        <div><span>门票</span>展示のみ 大人 ¥520 / 子ども ¥210 / 展示+全ショー 大人 ¥1,460 / 子ども ¥530</div>
+        <div><span>电话</span>042-469-6100</div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Spot 4: teamLab Planets -->
+  <article class="spot-card reverse featured">
+    <div class="spot-photo">
+      <img src="images/teamlab-main.jpg" alt="teamLab Planets TOKYO 豊洲 外観" loading="lazy">
+      <div class="photo-tag">DAY 4 · 上午</div>
+    </div>
+    <div class="spot-body">
+      <div class="spot-no">04 · TEAMLAB PLANETS</div>
+      <h3 class="spot-name">teamLab Planets TOKYO<span class="accent-line"></span></h3>
+      <p class="spot-desc">脱鞋走进去，水面倒映着无限延伸的光，花朵在空中漂浮，镜子把身影复制到无穷远——<strong>不是看艺术，是身在艺术里</strong>。小孩在里面会本能地转圈、尖叫、笑；大人会走出来说「我没想到会这么好哭」。豊洲站出来走1分钟，<strong>必须提前在官网预约</strong>，现场无票可买。</p>
+      <div class="spot-meta">
+        <div><span>地址</span>〒135-0061 東京都江東区豊洲6-1-16</div>
+        <div><span>交通</span>ゆりかもめ <strong>新豊洲駅</strong> 徒歩1分 / 東京メトロ有楽町線 豊洲駅 徒歩10分</div>
+        <div><span>门票</span>大人（18歳以上）<strong>¥3,600〜</strong> / 子ども（4-12歳）¥1,500 / 3歳以下 無料</div>
+        <div><span>注意</span><strong>要事前予約</strong>（公式サイト teamlabplanets.dmm.com） / 裸足必須 / ショートパンツ推奨</div>
+        <div><span>时间</span>营业时间请在官网确认（随季节变动）</div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Spot 5: 日本科学未来館 -->
+  <article class="spot-card featured">
+    <div class="spot-photo">
+      <img src="images/miraikan-main.jpg" alt="日本科学未来館 お台場 外観" loading="lazy">
+      <div class="photo-tag">DAY 4 · 下午</div>
+      <div class="spot-thumbs">
+        <img src="images/miraikan-main.jpg" alt="外観" onclick="this.closest('.spot-card').querySelector('.spot-photo > img').src=this.src">
+        <img src="images/miraikan-interior.jpg" alt="展示ホール" onclick="this.closest('.spot-card').querySelector('.spot-photo > img').src=this.src">
+        <img src="images/miraikan-dome.jpg" alt="ドーム球幕" onclick="this.closest('.spot-card').querySelector('.spot-photo > img').src=this.src">
+      </div>
+    </div>
+    <div class="spot-body">
+      <div class="spot-no">05 · MIRAIKAN · SCIENCE FUTURE</div>
+      <h3 class="spot-name">日本科学未来館<span class="accent-line"></span></h3>
+      <p class="spot-desc">お台場沿いの丸い白い建物、まるで宇宙船みたい。日本航天员监修的 <strong>「地球球体装置 Geo-Cosmos」</strong>（直径6m的地球LED球）挂在天花板中央，实时显示地球云层；球幕剧场放映宇宙探索影片，孩子走出来会问很多以前没想到的问题。<strong>入馆大人 ¥630 / 18歳以下 ¥210（土曜は18歳以下無料）</strong>，性价比极高。</p>
+      <div class="spot-meta">
+        <div><span>地址</span>〒135-0064 東京都江東区青海2-3-6</div>
+        <div><span>交通</span>ゆりかもめ <strong>東京国際クルーズターミナル駅</strong> 徒歩5分 / テレコムセンター駅 徒歩4分</div>
+        <div><span>从豊洲</span>ゆりかもめで新豊洲→テレコムセンター（約3駅 約10分）</div>
+        <div><span>开馆</span>10:00—17:00（入館16:30まで）<strong>火曜定休</strong> → Day 4 水曜 ✓</div>
+        <div><span>门票</span>常設展 大人 <strong>¥630</strong> / 18歳以下 ¥210（土曜18歳以下無料）/ 未就学児 無料</div>
+        <div><span>电话</span>03-3570-9151</div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Spot 6: 新宿・銀座 -->
+  <article class="spot-card reverse">
+    <div class="spot-photo">
+      <img src="images/shinjuku-sky.jpg" alt="新宿 西口 高層ビル群" loading="lazy">
+      <div class="photo-tag">DAY 1 & 5 · 城市</div>
+      <div class="spot-thumbs">
+        <img src="images/shinjuku-sky.jpg" alt="新宿摩天楼" onclick="this.closest('.spot-card').querySelector('.spot-photo > img').src=this.src">
+        <img src="images/ginza-walk.jpg" alt="银座步行街" onclick="this.closest('.spot-card').querySelector('.spot-photo > img').src=this.src">
+        <img src="images/ginza-night.jpg" alt="银座和光夜景" onclick="this.closest('.spot-card').querySelector('.spot-photo > img').src=this.src">
+      </div>
+    </div>
+    <div class="spot-body">
+      <div class="spot-no">06 · SHINJUKU · GINZA</div>
+      <h3 class="spot-name">新宿 + 銀座<span class="accent-line"></span></h3>
+      <p class="spot-desc">两个城市的符号，适合放在行程的首尾。<strong>銀座</strong>——Day 1 抵达后下午散步，中央通りの週末歩行者天国（週末 12:00-18:00 禁车），孩子可以在大马路中间走路，WAKO 的时钟楼是绝佳拍照背景。<strong>新宿</strong>——夜晚的居酒屋、思い出横丁的串烧烟火气、紀伊國屋書店。从赤坂出发两者都在 20 分钟地铁内，随时可以加进任何一天的行程。</p>
+      <div class="spot-meta">
+        <div><span>銀座</span>東京メトロ <strong>銀座駅</strong>（銀座線・丸の内線・日比谷線）→ 赤坂見附から約10分</div>
+        <div><span>新宿</span>東京メトロ 丸の内線 <strong>新宿駅</strong> → 赤坂見附から約25分</div>
+        <div><span>歩行天国</span>銀座中央通り 土日祝 12:00-18:00（天候による）</div>
+        <div><span>推荐</span>銀座：WAKO 時計台前写真 · 新宿：思い出横丁 夕食</div>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<!-- ============ DAY 1 ============ -->
+<div class="day-panel">
+  <div class="day-header-row">
+    <div class="day-badge">DAY 1</div>
+    <div class="day-h">6月21日 · 周日<small>OSAKA → TOKYO · 銀座初夜</small></div>
+  </div>
+  <div class="timeline">
+    <div class="slot highlight">
+      <div class="time"><strong>08:20</strong><em>新大阪</em></div>
+      <div class="event">
+        <h3>新大阪 → 東京 · のぞみ号</h3>
+        <p>新干线 Nozomi 约 2 小时 30 分钟到达东京。提前网上购票（JR 官网或 e5489），自由席通常可以找到座位，但周日上午有时较满，建议买指定席。孩子靠窗可以看富士山（晴天在新富士站附近可以看到）。</p>
+        <small>時刻・料金は JR東海 / JR西日本 公式サイトで確認 · 児童半額（6-11歳）</small>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time"><strong>11:00</strong><em>到达</em></div>
+      <div class="event">
+        <h3>東京駅 丸の内 · 午食 + 散步</h3>
+        <p>下车后先在丸の内ブリックスクエア或東京駅 KITTE（旧JP邮局改造，顶楼可俯瞰东京站红砖穹顶）午饭，随意逛一逛。不用着急去酒店——东京站就是一件值得站在里面发愣的建筑。</p>
+        <small>LUNCH · WALK · EXPLORE MARUNOUCHI</small>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time"><strong>13:30</strong><em>銀座</em></div>
+      <div class="event">
+        <h3>銀座 中央通り 散步 + 銀座 SIX / WAKO</h3>
+        <p>东京站附近走路到银座不到 15 分钟，或地铁 1 站。周日的银座中央通り是步行者天国（12:00-18:00 禁车），孩子可以走在大马路中间。在 WAKO 时钟楼前拍全家福，进松屋銀座看看橱窗，买个伴手礼。</p>
+        <small>歩行者天国 週末 12:00-18:00（天候による）</small>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time"><strong>15:30</strong><em>チェックイン</em></div>
+      <div class="event">
+        <h3>赤坂グランベルホテル チェックイン（14:00〜）</h3>
+        <p>銀座から地铁でダイレクト（銀座線 銀座→赤坂見附 約 10 分）。14:00 以降入室可，在此之前可以寄存行李。赤坂見附駅 10 番出口から徒歩 2 分 — 非常方便，之后几天的所有行程都是从这里出发。</p>
+        <small>〒107-0052 港区赤坂3-10-9 · TEL 03-5575-7130 · CI 14:00 / CO 11:00</small>
+      </div>
+    </div>
+    <div class="slot highlight">
+      <div class="time"><strong>18:30</strong><em>夕食</em></div>
+      <div class="event">
+        <h3>赤坂エリア 夕食</h3>
+        <p>赤坂サカス 周辺は多国籍グルメ充实——日本料理、中華、韓国料理すべてある。<strong>TBS 赤坂サカス</strong> 商业设施内的餐厅适合家庭，或者往赤坂一丁目方向走，街边的日本料理各有特色。第一晚不要太复杂，吃完早点休息，明天日程紧凑。</p>
+        <small>DINNER · AKASAKA SACAS AREA</small>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ DAY 2 ============ -->
+<div class="day-panel">
+  <div class="day-header-row">
+    <div class="day-badge">DAY 2</div>
+    <div class="day-h">6月22日 · 周一<small>国立新美術館 → 米国大使館ビザ → 代官山蔦屋</small></div>
+  </div>
+  <div class="timeline">
+    <div class="slot">
+      <div class="time"><strong>09:30</strong><em>出发</em></div>
+      <div class="event">
+        <h3>ホテル → 乃木坂 · 国立新美術館</h3>
+        <p>从酒店步行到赤坂駅（千代田线），坐 1 站到乃木坂駅，直接从 6 番出口进入国立新美術館。地铁约 3 分钟，出口到入口步行 2 分钟。10:00 开馆时到达，避开人群。</p>
+        <small>赤坂駅 (千代田線) → 乃木坂駅 1駅 3分</small>
+      </div>
+    </div>
+    <div class="slot highlight">
+      <div class="time"><strong>10:00</strong><em>美術館</em></div>
+      <div class="event">
+        <h3>国立新美術館 — 黒川紀章の光と曲線</h3>
+        <p>先在大厅仰望那面<strong>波浪玻璃幕墙</strong>——14,000 ㎡ 的室内是日本最大的展览面积。确认当期展览（官网 nact.jp），进 1-2 个感兴趣的展览厅。孩子可以欣赏空间感本身，不用强迫看「懂」每一件作品。大厅内的倒锥形咖啡馆（brasserie PAUL BOCUSE）拍照很好看。</p>
+        <small>OPEN 10:00 · CLOSED TUE · nact.jp</small>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time"><strong>12:00</strong><em>ランチ</em></div>
+      <div class="event">
+        <h3>六本木 / ミッドタウン エリア ランチ</h3>
+        <p>从美术馆步行 5 分钟可达<strong>東京ミッドタウン</strong>（港区赤坂9-7-1），内有多家餐厅，适合家庭午饭。或者在六本木ヒルズ的美食楼层。吃完在附近稍作休息，14:00 要去大使馆。</p>
+        <small>LUNCH · MIDTOWN OR ROPPONGI HILLS · BUFFER BEFORE EMBASSY</small>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time"><strong>13:30</strong><em>向大使馆</em></div>
+      <div class="event">
+        <h3>返酒店 → 赤坂 · 整理准备</h3>
+        <p>从六本木搭地铁（日比谷线 or 大江戸線）回赤坂見附附近。把不需要带进使馆的物品（手机、相机、笔记本电脑）存放酒店，只带护照、DS-160 确认页、签证预约确认、照片、支付证明。大使馆 5 分钟路程。</p>
+        <small>大使馆禁止携带：手机 / 电子设备 / 大背包 / 食物饮料</small>
+      </div>
+    </div>
+    <div class="slot highlight">
+      <div class="time"><strong>14:00</strong><em>ビザ面接</em></div>
+      <div class="event">
+        <h3>米国大使館 · 非移民ビザ面接</h3>
+        <p>大使馆地址：东京都港区赤坂1-10-5（溜池山王駅 または 赤坂見附 から徒步圏内）。到访前 15 分钟在外等待（不提早进入）。按预约时间进入，安检→指纹→面谈，通常 1-2 小时内完成，结果当场告知。护照会留馆 3-5 工作日后快递返还。面谈结束后心情放松！</p>
+        <small>東京都港区赤坂1-10-5 · 着用30分前まで外で待機 · 長時間に備えスナック持参不可</small>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time"><strong>16:00</strong><em>代官山へ</em></div>
+      <div class="event">
+        <h3>赤坂見附 → 代官山 · 蔦屋書店 散策</h3>
+        <p>大使馆结束，从赤坂見附搭銀座線到渋谷，换乘東急東横線一站到代官山（约 25 分钟）。蔦屋書店的旅行、艺术、科学区让大人小孩各自逛，Starbucks 露台点一杯，今天的辛苦值得奖励。</p>
+        <small>赤坂見附(銀座線) → 渋谷 → (東横線) → 代官山 計約25分</small>
+      </div>
+    </div>
+    <div class="slot highlight">
+      <div class="time"><strong>19:00</strong><em>夕食</em></div>
+      <div class="event">
+        <h3>新宿 夕食 · 思い出横丁 or 伊勢丹デパ地下</h3>
+        <p>代官山 → 渋谷 → 新宿（JR 山手線 / 埼京線 约10分）。新宿东口的<strong>思い出横丁</strong>是昭和年代的串烧小巷，烟雾弥漫，居酒屋一家挨一家——带孩子感受一下氛围、吃几串烤鸟也没问题。或者去伊勢丹デパ地下买便当、甜点，带回酒店悠闲吃。</p>
+        <small>DINNER · SHINJUKU OMOIDE YOKOCHO OR ISETAN B2</small>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ DAY 3 ============ -->
+<div class="day-panel">
+  <div class="day-header-row">
+    <div class="day-badge">DAY 3</div>
+    <div class="day-h">6月23日 · 周二<small>多摩六都科学館 — プラネタリウム全日</small></div>
+  </div>
+  <div class="timeline">
+    <div class="slot">
+      <div class="time"><strong>08:30</strong><em>出发</em></div>
+      <div class="event">
+        <h3>ホテル → 新宿 → 花小金井 · 移動</h3>
+        <p>赤坂見附（丸ノ内線）→ 新宿（約 25 分）→ 西武新宿線 快速 → 花小金井（約 25 分）→ はなバス第4北ルート（約 6 分）または 徒歩 18 分 → 多摩六都科学館。总计约 60-70 分钟，留早出发，开馆 9:30 到场。</p>
+        <small>はなバス 150-180円 · 花小金井駅北口から 042-469-6100 で時刻確認</small>
+      </div>
+    </div>
+    <div class="slot highlight">
+      <div class="time"><strong>09:45</strong><em>到着</em></div>
+      <div class="event">
+        <h3>多摩六都科学館 開館 · まずプラネタリウム整理券</h3>
+        <p>入館後すぐに<strong>プラネタリウムの整理券</strong>を取る（上映時間指定制、開館後すぐ満員になる）。整理券をとったら展示エリアへ。</p>
+        <small>展示のみ 大人 ¥520 / 子 ¥210 · コンプリート（全ショー付） 大人 ¥1,460 / 子 ¥530</small>
+      </div>
+    </div>
+    <div class="slot highlight">
+      <div class="time"><strong>10:00</strong><em>体験</em></div>
+      <div class="event">
+        <h3>展示ゾーン → 実験ショー → プラネタリウム</h3>
+        <p>「光・熱・電気・生命・宇宙」各ゾーンを探検。科学実験ショーは予約不要で時間ごとに開催。<strong>プラネタリウム（世界最大级、口径 27.5m）</strong> は孩子这辈子不会忘记的体验——270° 全天周映像，宇宙探索ドキュメンタリー。看完之后孩子会问「月亮有多远」「太阳会不会爆炸」，带好耐心回答她。</p>
+        <small>SCIENCE SHOW · PLANETARIUM · INTERACTIVE ZONE · 9:30-17:00</small>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time"><strong>13:00</strong><em>昼食</em></div>
+      <div class="event">
+        <h3>館内レストラン or 近くでランチ</h3>
+        <p>馆内有餐厅，也可以带自己的便当在馆外草地吃（馆区内有绿地区域）。</p>
+        <small>LUNCH IN MUSEUM OR NEARBY</small>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time"><strong>14:00</strong><em>续玩</em></div>
+      <div class="event">
+        <h3>午后 继续探索 / 第二场ショー</h3>
+        <p>下午的实验 Show 场次，或者再看一场球幕电影（コンプリートチケット 的话可以看多场）。孩子玩够了之后 15:30 启程回来。</p>
+        <small>最后発券 16:00 · 全館 17:00 閉館</small>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time"><strong>16:30</strong><em>帰路</em></div>
+      <div class="event">
+        <h3>新宿 経由 帰酒店 · 新宿で夕食</h3>
+        <p>回程時間的話在新宿逛一圈——紀伊國屋書店给孩子选一本，或者在高島屋タイムズスクエア B2 买甜点带回酒店。早点休息，明天 Day 4 有两大游乐场。</p>
+        <small>花小金井 → 新宿 → 赤坂見附 計約55分</small>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ DAY 4 ============ -->
+<div class="day-panel">
+  <div class="day-header-row">
+    <div class="day-badge">DAY 4</div>
+    <div class="day-h">6月24日 · 周三<small>teamLab Planets 豊洲 → 日本科学未来館 お台場</small></div>
+  </div>
+  <div class="timeline">
+    <div class="slot">
+      <div class="time"><strong>09:00</strong><em>向豊洲</em></div>
+      <div class="event">
+        <h3>ホテル → 豊洲 · teamLab Planets へ</h3>
+        <p>赤坂見附（有楽町線）→ 豊洲（約 20 分）→ ゆりかもめに乗換 → 新豊洲（1 駅）。新豊洲駅から teamLab Planets まで徒歩 1 分。</p>
+        <small>有楽町線 赤坂見附 → 豊洲 約20分 · ゆりかもめ 1駅</small>
+      </div>
+    </div>
+    <div class="slot highlight">
+      <div class="time"><strong>10:00</strong><em>teamLab</em></div>
+      <div class="event">
+        <h3>teamLab Planets · 光と水の中へ</h3>
+        <p><strong>脱鞋入场</strong>，跟着引导走进第一个房间——冰凉的水池里倒映无数光花漂浮。之后每一个房间都是完全不同的体验：镜子无限延伸、花朵从脚边生长、鲤鱼在脚下游过。完整游览约 60-90 分钟。预约时间对应入场，不用全程跟团。<strong>出口旁有纪念品店</strong>，孩子会要买东西——提前说好预算。</p>
+        <small>要事前予約 teamlabplanets.dmm.com · 裸足必須 · ショートパンツ / スカート推奨（濡れる）</small>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time"><strong>12:00</strong><em>ランチ</em></div>
+      <div class="event">
+        <h3>豊洲 ららぽーと or ゆりかもめ でお台場方向 ランチ</h3>
+        <p>豊洲エリアの<strong>ららぽーと豊洲</strong>（臨海副都心の大型商业设施）で昼食。餐饮选择丰富，适合家庭。午饭后坐 ゆりかもめ 继续前进台场方向（新豊洲 → テレコムセンター 约 10 分）。</p>
+        <small>LUNCH · LALAPORT TOYOSU · 豊洲駅/新豊洲駅周辺</small>
+      </div>
+    </div>
+    <div class="slot highlight">
+      <div class="time"><strong>14:00</strong><em>未来館</em></div>
+      <div class="event">
+        <h3>日本科学未来館 · Geo-Cosmos と宇宙探索</h3>
+        <p>从 テレコムセンター駅 步行 4 分钟到入口。进门抬头就能看到<strong>直径 6m 的 Geo-Cosmos 地球球体装置</strong>——这个悬在半空的 LED 地球实时显示云层，是当天最震撼的视觉之一。三楼的「宇宙」区和「生命」区给孩子解读宇宙和人体，球幕剧场（要单独购票）放映宇宙探索纪录片。</p>
+        <small>〒135-0064 江東区青海2-3-6 · 常設展 大人¥630 / 18歳以下¥210 · 10:00-17:00 入館16:30まで</small>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time"><strong>17:00</strong><em>出发回酒店</em></div>
+      <div class="event">
+        <h3>お台場 → ホテル / 夕食</h3>
+        <p>テレコムセンター（ゆりかもめ）→ 新橋（東海道線）or 大崎（りんかい線）→ 赤坂见附方向。或者路过 お台場海浜公園 看一眼东京湾的夕阳，再打道回府。</p>
+        <small>帰りはりんかい線 東京テレポート駅 → 大崎 → JR山手線 → 渋谷 → 千代田線 → 赤坂 も可</small>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ DAY 5 ============ -->
+<div class="day-panel">
+  <div class="day-header-row">
+    <div class="day-badge">DAY 5</div>
+    <div class="day-h">6月25日 · 周四<small>丸の内 / 銀座 自由时间 → 帰路</small></div>
+  </div>
+  <div class="timeline">
+    <div class="slot">
+      <div class="time"><strong>09:00</strong><em>CO 前</em></div>
+      <div class="event">
+        <h3>ホテル チェックアウト（11:00 まで）</h3>
+        <p>退房前可以在赤坂サカス边的スターバックス吃早饭，或者在酒店内悠闲早餐。11:00 前退房，行李可寄存，然后轻装出发做最后半天的東京时光。</p>
+        <small>CI 14:00 / CO 11:00 · TEL 03-5575-7130</small>
+      </div>
+    </div>
+    <div class="slot highlight">
+      <div class="time"><strong>11:00</strong><em>最後の朝</em></div>
+      <div class="event">
+        <h3>銀座 / 丸の内 ショッピング・散步</h3>
+        <p>如果 Day 1 没逛够，今天上午再去一次銀座。周四的银座没有歩行者天国，但人少更悠闲。ITOYA（文具老店）、松屋銀座（伴手礼）、銀座 SIX 的地下食品层。或者去東京駅丸の内中央口正面拍完最后一张照片，再去 KITTE 地下买便当带上新干线吃。</p>
+        <small>銀座・丸の内 自由时间</small>
+      </div>
+    </div>
+    <div class="slot">
+      <div class="time"><strong>13:00</strong><em>向東京駅</em></div>
+      <div class="event">
+        <h3>東京駅 回酒店取行李 → のぞみ 乗車</h3>
+        <p>从銀座徒步或地铁到东京站（10 分钟内）。取完酒店寄存的行李，前往東京駅乗車。建議搭乘 14:00 前後出発的のぞみ，新大阪到着 16:30 頃。</p>
+        <small>時刻は JR公式サイトで確認 · 余裕を持って30分前には東京駅ホームへ</small>
+      </div>
+    </div>
+    <div class="slot highlight">
+      <div class="time"><strong>14:00</strong><em>帰路</em></div>
+      <div class="event">
+        <h3>東京 → 新大阪 · のぞみ 約2時間30分</h3>
+        <p>坐在新干线里打开便当，看着窗外从城市变成田野再变成关西的丘陵——五天的东京在这段路程里慢慢沉淀下来。孩子在座位上睡着之前，问她最喜欢哪一天：可能是星象仪、可能是 teamLab、可能是那个还没说完的宇宙问题。</p>
+        <small>新大阪着 約16:30 頃</small>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ INFO GRID ============ -->
+<div class="day-panel">
+  <div class="day-header-row">
+    <div class="day-badge" style="background:linear-gradient(135deg,#4d6b7e,#2a3d52)">INFO</div>
+    <div class="day-h">旅行实用信息<small>PRACTICAL · HOTEL · TRANSPORT · TIPS</small></div>
+  </div>
+  <div class="info-grid">
+    <div class="info-card">
+      <div class="label">Hotel · 住宿</div>
+      <h4>赤坂グランベルホテル</h4>
+      <div class="rows">
+        <div class="row"><span>地址</span><strong>〒107-0052 港区赤坂3-10-9</strong></div>
+        <div class="row"><span>电话</span><strong>03-5575-7130</strong></div>
+        <div class="row"><span>チェックイン</span>14:00 / チェックアウト 11:00</div>
+        <div class="row"><span>交通</span>赤坂見附駅 10番出口 徒歩2分（丸の内線・銀座線）</div>
+        <div class="row"><span>特点</span>设计师酒店，六本木/赤坂/银座全在20分钟内</div>
+      </div>
+    </div>
+    <div class="info-card">
+      <div class="label">Transport · 交通</div>
+      <h4>东京交通卡与 IC 卡</h4>
+      <div class="rows">
+        <div class="row"><span>推荐</span><strong>Suica / PASMO（交通 IC 卡）</strong></div>
+        <div class="row"><span>充值</span>东京站、各地铁站自动机 · 支持 Apple Pay</div>
+        <div class="row"><span>ゆりかもめ</span>豊洲↔お台場・テレコムセンター 均适用 IC 卡</div>
+        <div class="row"><span>はなバス</span>多摩六都方向 · 花小金井駅北口 · ¥150-180</div>
+        <div class="row"><span>新干线</span>时刻・料金は JR 官网预约（こどもは大人の半額）</div>
+      </div>
+    </div>
+    <div class="info-card">
+      <div class="label">Tickets · 必須予約</div>
+      <h4>提前预约事项</h4>
+      <div class="rows">
+        <div class="row"><span>★必须</span><strong>teamLab Planets（现场无票可买）</strong></div>
+        <div class="row"><span>预约</span>teamlabplanets.dmm.com（可选日期/时段）</div>
+        <div class="row"><span>推荐</span>多摩六都・プラネタリウム（開館後すぐ売切れ）</div>
+        <div class="row"><span>国立新美</span>特别展可提前官网购票（nact.jp）</div>
+        <div class="row"><span>注意</span>未来館 球幕剧场 当日购票，早去早得</div>
+      </div>
+    </div>
+    <div class="info-card">
+      <div class="label">Weather · 6月东京天气</div>
+      <h4>梅雨シーズン対策</h4>
+      <div class="rows">
+        <div class="row"><span>气候</span>6月是梅雨季节，多云或小雨，22-28℃</div>
+        <div class="row"><span>必带</span><strong>折叠雨伞（大人小孩各一把）</strong></div>
+        <div class="row"><span>安慰</span>下雨天室内景点更空旷 · 反而是好事</div>
+        <div class="row"><span>teamLab</span>雨天效果其实更好（水面反光更美）</div>
+        <div class="row"><span>备用</span>雨天的银座も趣味がある、逗留商场也值</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ CAUTIONS ============ -->
+<div class="day-panel cautions-panel">
+  <div class="day-header-row" style="border-bottom-color:rgba(217,164,65,0.25)">
+    <div class="day-badge">注意</div>
+    <div class="day-h">关键提醒 / Key Reminders<small>BEFORE YOU GO · DOUBLE CHECK THESE</small></div>
+  </div>
+  <div class="caution-list">
+    <div class="item">
+      <div class="ico">★</div>
+      <div class="text"><strong>teamLab Planets 必须提前预约</strong>——网上购票（teamlabplanets.dmm.com），没有预约无法入场。选好日期（Day 4 / 6月24日）和时段（推荐 10:00-10:30），完成支付后保存确认邮件截图。</div>
+    </div>
+    <div class="item">
+      <div class="ico">!</div>
+      <div class="text"><strong>国立新美術館・日本科学未来館 两馆火曜定休</strong>。行程已妥善规划：国立新美術館 → Day 2 月曜 ✓，日本科学未来館 → Day 4 水曜 ✓，多摩六都科学館（月曜定休）→ Day 3 火曜 ✓。请勿随意调换日程。</div>
+    </div>
+    <div class="item">
+      <div class="ico">!</div>
+      <div class="text"><strong>米国大使館 Day 2（6/22）14:00 · 禁止物品</strong>——手机、笔记本电脑、平板、食物饮料、大型背包均不得带入。提前把这些存放酒店。只带护照、DS-160 确认页、预约确认单、照片、财力证明。</div>
+    </div>
+    <div class="item">
+      <div class="ico">☔</div>
+      <div class="text"><strong>6 月梅雨 · 折叠雨伞必带</strong>。所有景点均为室内，雨天不影响行程，但转移途中会淋雨。孩子一把、大人一把，共两把。也可在东京便利店（¥500 左右）应急购买。</div>
+    </div>
+    <div class="item">
+      <div class="ico">👟</div>
+      <div class="text"><strong>teamLab Planets 注意穿着</strong>——脱鞋入场（会提供储鞋袋），有水池体验，<strong>裤子/裙子须在膝盖以上</strong>（或卷起），穿着会弄湿下半身。带换洗衣物或准备快干布料。</div>
+    </div>
+    <div class="item">
+      <div class="ico">📞</div>
+      <div class="text">
+        赤坂グランベルホテル <strong>03-5575-7130</strong> ·
+        日本科学未来館 <strong>03-3570-9151</strong> ·
+        多摩六都科学館 <strong>042-469-6100</strong> ·
+        代官山蔦屋書店 <strong>03-3770-2525</strong>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ FAMILY BAND ============ -->
+<div class="family-band">
+  <div class="caption">
+    <div class="caption-eyebrow">A SONG FROM FIVE DAYS</div>
+    <div class="caption-text">孩子记住了宇宙有多大 · 父母记住了孩子的那一声「哇」<br><span style="color:var(--gold-deep)">——带她来看这个世界，是给她最好的东西。</span></div>
+  </div>
+  <div class="silhouettes">
+    <div class="hill"></div>
+    <div class="person p-dad"><i></i></div>
+    <div class="person p-mom"><i></i></div>
+    <div class="person p-kid"><i></i></div>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="footer-quote">五天、六个地方、三个人，带她看见她以前从没想过的世界。</div>
+  <div>发现东京 · 科学と芸術の旅 · 2026年 6月21日-25日 · 从大阪出发</div>
+  <div class="footer-credit">
+    PHOTOS · Wikimedia Commons (国立新美術館 / 日本科学未来館 / 多摩六都科学館 / 新宿 / 銀座 / teamLab Planets外観 — CC License) <br>
+    BGM · 70年代歌謡メドレー · 仅作个人家族旅行规划使用 · 所有景点信息以官方网站当期公告为准
+  </div>
+</footer>
+
+<!-- ============ BACKGROUND MUSIC ============ -->
+<audio id="bgm" src="bgm.m4a" loop preload="auto"></audio>
+<button id="music-toggle" class="music-toggle paused" type="button" aria-label="背景音乐" title="播放背景音乐"><span class="music-icon">♪</span></button>
+
+<script>
+(function() {
+  const audio = document.getElementById('bgm');
+  if (!audio) return;
+
+  const fab = document.getElementById('music-toggle');
+  const player = document.getElementById('music-player');
+  const playBtn = document.getElementById('mp-btn');
+  const trackEl = document.getElementById('mp-track');
+  const fillEl = document.getElementById('mp-fill');
+  const thumbEl = document.getElementById('mp-thumb');
+  const timeEl = document.getElementById('mp-time');
+
+  audio.volume = 0.38;
+
+  function fmt(t){ if(!isFinite(t)||t<0)t=0; const m=Math.floor(t/60), s=Math.floor(t%60); return m+':'+(s<10?'0':'')+s; }
+
+  function reflect(){
+    const playing = !audio.paused;
+    if (player) player.classList.toggle('playing', playing);
+    if (fab) {
+      fab.classList.toggle('playing', playing);
+      fab.classList.toggle('paused', !playing);
+      fab.title = playing ? '暂停背景音乐' : '播放背景音乐';
+    }
+  }
+  function updateProgress(){
+    const dur = audio.duration || 0;
+    const pct = dur ? (audio.currentTime/dur)*100 : 0;
+    if (fillEl) fillEl.style.width = pct+'%';
+    if (thumbEl) thumbEl.style.left = pct+'%';
+    if (timeEl) timeEl.textContent = fmt(audio.currentTime)+' / '+fmt(dur);
+  }
+  audio.addEventListener('play', reflect);
+  audio.addEventListener('pause', reflect);
+  audio.addEventListener('timeupdate', updateProgress);
+  audio.addEventListener('loadedmetadata', updateProgress);
+  audio.addEventListener('durationchange', updateProgress);
+
+  function toggle(e){ if(e) e.stopPropagation(); if(audio.paused) audio.play().catch(function(){}); else audio.pause(); }
+  if (playBtn) playBtn.addEventListener('click', toggle);
+  if (fab) fab.addEventListener('click', toggle);
+
+  if (trackEl) {
+    let dragging = false;
+    function seek(e){
+      const rect = trackEl.getBoundingClientRect();
+      const x = (e.touches && e.touches[0]) ? e.touches[0].clientX : e.clientX;
+      let ratio = (x - rect.left) / rect.width;
+      ratio = Math.max(0, Math.min(1, ratio));
+      if (audio.duration) audio.currentTime = ratio * audio.duration;
+      updateProgress();
+    }
+    trackEl.addEventListener('mousedown', function(e){dragging=true;seek(e);e.preventDefault()});
+    document.addEventListener('mousemove', function(e){if(dragging)seek(e)});
+    document.addEventListener('mouseup', function(){dragging=false});
+    trackEl.addEventListener('touchstart', seek, {passive:true});
+    trackEl.addEventListener('touchmove', seek, {passive:true});
+  }
+
+  // Entry overlay
+  const overlay = document.getElementById('enter-overlay');
+  if (overlay) {
+    document.documentElement.style.overflow = 'hidden';
+    document.body.style.overflow = 'hidden';
+    let entered = false;
+    function enterTrip(){
+      if (entered) return;
+      entered = true;
+      overlay.classList.add('hidden');
+      document.documentElement.style.overflow = '';
+      document.body.style.overflow = '';
+      audio.play().catch(function(){});
+      setTimeout(function(){ overlay.style.display='none'; }, 700);
+    }
+    overlay.addEventListener('click', enterTrip);
+    overlay.addEventListener('keydown', enterTrip);
+  }
+
+  // Fallback gestures
+  const gestures = ['click','scroll','keydown','touchstart'];
+  function autoStart(){
+    gestures.forEach(function(ev){ document.removeEventListener(ev, autoStart); });
+    if (audio.paused) audio.play().catch(function(){});
+  }
+  gestures.forEach(function(ev){ document.addEventListener(ev, autoStart, {passive:true}); });
+
+  audio.play().catch(function(){});
+  reflect(); updateProgress();
+})();
+</script>
+
+</body>
+</html>
